@@ -33,13 +33,13 @@ Mobile.tap(findTestObject("Object Repository/Page_home/button_Masuk"), 0)
 Mobile.delay(5)
 
 'Melakukan input pada textbox no.hp atau email'
-Mobile.setText(Mobile.fromXpath("//*[@text='Masukkan no. handphone atau email' or @content-desc='input_email']"), 'achmadsyahhidayat45@gmail.com', 10)
+Mobile.setText(Mobile.fromXpath("//*[@text='Masukkan no. handphone atau email']"), 'achmadsyahhidayat45@gmail.com', 10)
 
 'Melakukan input pada textbox no.hp atau email'
-Mobile.setText(Mobile.fromXpath("//*[@text='Masukkan passwordmu' or @content-desc='input_email']"), 'Qwerty999!', 10)
+Mobile.setText(Mobile.fromXpath("//*[@text='Masukkan passwordmu']"), 'Qwerty999!', 10)
 
 'Melakukan tap pada button masuk'
-Mobile.tap(Mobile.fromXpath("//*[@text='MASUK' or @text='Login']"), 10)
+Mobile.tap(Mobile.fromXpath("//*[@text='Masuk']"), 10)
 
 'Memastikan login berhasil dan direct kehalaman home'
 Mobile.verifyTextPresent('Home', 10, FailureHandling.STOP_ON_FAILURE)
